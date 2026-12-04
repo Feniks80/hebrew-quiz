@@ -7,7 +7,7 @@
   function isPhrase(it) { return /\s/.test(it.he.trim()); }
   function canBuild(it) {
     var h = it.he.trim();
-    if (/["'׳״.\d]/.test(h)) return false;
+    if (/["'׳״.\d*…]/.test(h)) return false;
     if (isPhrase(it)) { var w = h.split(/\s+/); return w.length >= 2 && w.length <= 6; }
     return h.length >= 2 && h.length <= 8;
   }
