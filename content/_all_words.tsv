@@ -2036,6 +2036,175 @@ core	cooking	חצי כוס סוכר	полстакана сахара
 core	cooking	בצק	тесто
 core	cooking	רוטב	соус
 core	cooking	האוכל נשרף	еда подгорела
+dental	patient	כואבת לי השן	у меня болит зуб
+dental	patient	כואבות לי השיניים	у меня болят зубы
+dental	patient	כואב לי כשאני לועס	мне больно, когда я жую (м)
+dental	patient	כואב לי כשאני לועסת	мне больно, когда я жую (ж)
+dental	patient	יש לי רגישות לקר	у меня зубы чувствительны к холодному
+dental	patient	שן בינה	зуб мудрости
+dental	patient	חור בשן	дырка в зубе
+dental	patient	נשברה לי שן	у меня сломался зуб
+dental	patient	נפלה לי סתימה	у меня выпала пломба
+dental	patient	השן זזה	зуб шатается
+dental	patient	יש לי דלקת בשן	у меня воспаление в зубе
+dental	patient	יש לי נפיחות בלחי	у меня опухла щека
+dental	patient	לעשות סתימה	поставить пломбу
+dental	patient	עקירה	удаление зуба
+dental	patient	לעקור שן	удалить зуб
+dental	patient	טיפול שורש	лечение корневых каналов
+dental	patient	ניקוי אבנית	чистка зубного камня
+dental	patient	הרדמה מקומית	местная анестезия
+dental	patient	זריקת הרדמה	укол анестезии
+dental	patient	אפשר עוד הרדמה?	можно ещё анестезии?
+dental	patient	הפה עדיין רדום	рот ещё онемевший (после анестезии)
+dental	patient	לפתוח את הפה	открыть рот
+dental	patient	לשטוף את הפה	прополоскать рот
+dental	patient	לנשוך	кусать; прикусить
+dental	patient	לירוק	сплёвывать, плевать
+dental	patient	ביקורת	контрольный осмотр (у стоматолога)
+dental	patient	ביקורת כל חצי שנה	осмотр каждые полгода
+dental	patient	מרפאת שיניים	стоматологическая клиника
+dental	patient	מרפאת שיניים של קופת חולים	стоматология больничной кассы
+dental	patient	תור לרופא שיניים	запись к стоматологу
+dental	patient	אני מפחד מרופא שיניים	я боюсь зубных врачей (м)
+dental	patient	אני מפחדת מרופא שיניים	я боюсь зубных врачей (ж)
+dental	patient	כמה זה יעלה?	сколько это будет стоить?
+dental	patient	זה כלול בביטוח?	это входит в страховку?
+dental	patient	כמה ביקורים צריך?	сколько нужно визитов?
+dental	patient	מתי אפשר לאכול?	когда можно есть?
+dental	patient	אני צריך לבוא שוב?	мне нужно прийти ещё раз? (м)
+dental	patient	אני צריכה לבוא שוב?	мне нужно прийти ещё раз? (ж)
+dental	teeth	חניכיים	дёсны (мн.)
+dental	teeth	חניכיים מדממים	кровоточащие дёсны
+dental	teeth	דלקת חניכיים	воспаление дёсен (гингивит)
+dental	teeth	נסיגת חניכיים	опускание дёсен (рецессия)
+dental	teeth	עששת	кариес
+dental	teeth	שורש השן	корень зуба
+dental	teeth	עצב השן	нерв зуба
+dental	teeth	כתר	коронка (зубная)
+dental	teeth	גשר דנטלי	зубной мост
+dental	teeth	שתל	имплант (зубной)
+dental	teeth	תותבת	зубной протез (съёмный)
+dental	teeth	שן חלב	молочный зуб
+dental	teeth	שיניים קבועות	постоянные зубы
+dental	teeth	טוחנת	коренной зуб (моляр)
+dental	teeth	ניב	клык
+dental	teeth	חותכת	резец (передний зуб)
+dental	teeth	שן קדמית	передний зуб
+dental	teeth	לסת	челюсть
+dental	teeth	לסת עליונה	верхняя челюсть
+dental	teeth	לסת תחתונה	нижняя челюсть
+dental	teeth	חיך	нёбо
+dental	teeth	אבנית	зубной камень
+dental	teeth	רובד	зубной налёт
+dental	teeth	שיניים עקומות	кривые зубы
+dental	teeth	שן שבורה	сломанный зуб
+dental	teeth	חריקת שיניים	скрежет зубами (бруксизм)
+dental	teeth	ריח רע מהפה	неприятный запах изо рта
+dental	teeth	פה יבש	сухость во рту
+dental	teeth	מוגלה	гной
+dental	teeth	חוט דנטלי	зубная нить
+dental	teeth	מי פה	ополаскиватель для рта
+dental	procedures	צילום שיניים	рентген зубов
+dental	procedures	צילום פנורמי	панорамный снимок
+dental	procedures	צילום נשך	прикусной снимок
+dental	procedures	סתימה לבנה	белая (композитная) пломба
+dental	procedures	סתימה זמנית	временная пломба
+dental	procedures	החלפת סתימה	замена пломбы
+dental	procedures	כתר זמני	временная коронка
+dental	procedures	הדבקה	фиксация (коронки, моста) на цемент
+dental	procedures	לקחת מידות	снять слепок
+dental	procedures	שחזור שן	реставрация зуба
+dental	procedures	ציפויים	виниры (мн.)
+dental	procedures	גשר על שתלים	мост на имплантах
+dental	procedures	השתלה	имплантация
+dental	procedures	השתלת עצם	костная пластика (наращивание кости)
+dental	procedures	הרמת סינוס	синус-лифтинг
+dental	procedures	תותבת חלקית	частичный съёмный протез
+dental	procedures	טיפול שורש חוזר	повторное лечение каналов
+dental	procedures	עקירת שן בינה	удаление зуба мудрости
+dental	procedures	עקירה כירורגית	хирургическое удаление зуба
+dental	procedures	ניתוח חניכיים	операция на дёснах
+dental	procedures	הוצאת תפרים	снятие швов
+dental	procedures	ניקוי שיניים	профессиональная чистка зубов
+dental	procedures	איטום חריצים	герметизация фиссур
+dental	procedures	הלבנת שיניים	отбеливание зубов
+dental	procedures	יישור שיניים	исправление прикуса (ортодонтия)
+dental	procedures	הרדמה כללית	общий наркоз
+dental	procedures	גז צחוק	веселящий газ
+dental	procedures	הצעת מחיר לטיפול	смета на лечение
+dental	procedures	תוכנית טיפול	план лечения
+dental	clinic	רופאת שיניים	стоматолог (ж)
+dental	clinic	סייעת שיניים	ассистентка стоматолога
+dental	clinic	שיננית	гигиенистка (ж)
+dental	clinic	אורתודונט	ортодонт
+dental	clinic	פריודונט	пародонтолог
+dental	clinic	אנדודונט	эндодонт (лечение каналов)
+dental	clinic	כירורג פה ולסת	челюстно-лицевой хирург
+dental	clinic	טכנאי שיניים	зубной техник
+dental	clinic	מעבדת שיניים	зуботехническая лаборатория
+dental	clinic	מכשירים	инструменты (мн.)
+dental	clinic	סטריליזציה	стерилизация
+dental	clinic	לעקר מכשירים	стерилизовать инструменты
+dental	clinic	אוטוקלב	автоклав
+dental	clinic	חיטוי	дезинфекция
+dental	clinic	לחטא	дезинфицировать
+dental	clinic	טורבינה	бормашина (турбинный наконечник)
+dental	clinic	שואב רוק	слюноотсос
+dental	clinic	שאיבה	отсос, аспирация
+dental	clinic	כיסא טיפולים	стоматологическое кресло
+dental	clinic	מסכה	маска
+dental	clinic	כפפות חד-פעמיות	одноразовые перчатки
+dental	clinic	סינר עופרת	свинцовый фартук (для рентгена)
+dental	clinic	מלקחיים	щипцы (мн.)
+dental	clinic	גזה	марля, марлевый тампон
+dental	clinic	חומר הרדמה	анестетик
+dental	clinic	פסולת רפואית	медицинские отходы
+dental	clinic	מטופל	пациент (м)
+dental	clinic	מטופלת	пациентка (ж)
+dental	clinic	שאלון רפואי	медицинская анкета
+dental	clinic	יומן תורים	журнал записи (расписание приёма)
+dental	clinic	תזכורת לתור	напоминание о записи
+dental	clinic	אישור הגעה	подтверждение прихода (на приём)
+dental	clinic	ביטוח שיניים	стоматологическая страховка
+dental	clinic	החזר מהביטוח	возмещение от страховки
+dental	clinic	לשלם בתשלומים	платить в рассрочку
+dental	clinic	מזכירה רפואית	медицинский секретарь (ж)
+dental	clinic	חדר טיפולים	процедурный кабинет
+dental	staff	שבו בבקשה	садитесь, пожалуйста (мн.)
+dental	staff	תשב על הכיסא, בבקשה	садитесь в кресло, пожалуйста (к м)
+dental	staff	תשבי על הכיסא, בבקשה	садитесь в кресло, пожалуйста (к ж)
+dental	staff	תפתחי את הפה	откройте рот (к ж)
+dental	staff	תפתח גדול	откройте пошире (к м)
+dental	staff	תפתחי גדול	откройте пошире (к ж)
+dental	staff	תגיד אם כואב	скажите, если больно (к м)
+dental	staff	תגידי אם כואב	скажите, если больно (к ж)
+dental	staff	תרים יד אם כואב	поднимите руку, если больно (к м)
+dental	staff	תרימי יד אם כואב	поднимите руку, если больно (к ж)
+dental	staff	תשטוף, בבקשה	прополощите, пожалуйста (к м)
+dental	staff	תשטפי, בבקשה	прополощите, пожалуйста (к ж)
+dental	staff	תנשוך חזק על הגזה	прикусите покрепче марлю (к м)
+dental	staff	תנשכי חזק על הגזה	прикусите покрепче марлю (к ж)
+dental	staff	תנשום דרך האף	дышите через нос (к м)
+dental	staff	תנשמי דרך האף	дышите через нос (к ж)
+dental	staff	תרגיש קצת לחץ	вы почувствуете небольшое давление (к м)
+dental	staff	תרגישי קצת לחץ	вы почувствуете небольшое давление (к ж)
+dental	staff	עכשיו תהיה דקירה קטנה	сейчас будет небольшой укол
+dental	staff	לא לאכול שעתיים	не есть два часа
+dental	staff	לא לשתות חם היום	сегодня не пить горячее
+dental	staff	לא ללעוס בצד הזה	не жевать на этой стороне
+dental	staff	אחרי העקירה לא לירוק	после удаления не сплёвывать
+dental	staff	נקבע תור לביקורת	запишем вас на контрольный осмотр
+dental	staff	האם יש רגישות לתרופות?	есть ли у вас аллергия на лекарства?
+dental	staff	יש לך ביטוח שיניים?	у вас есть стоматологическая страховка? (к м)
+dental	staff	צריך לעשות צילום	нужно сделать снимок
+dental	staff	השן צריכה טיפול שורש	зубу нужно лечение каналов
+dental	staff	צריך לעקור את שן הבינה	нужно удалить зуб мудрости
+dental	staff	זה ייקח כמה דקות	это займёт несколько минут
+dental	staff	הרופא תיכף יגיע	врач сейчас подойдёт
+dental	staff	הרופאה תיכף תגיע	врач (ж) сейчас подойдёт
+dental	staff	סיימנו	мы закончили
+dental	staff	אפשר לחכות בחדר ההמתנה	можно подождать в зале ожидания
 digital	phone	וואטסאפ	WhatsApp (ватсап)
 digital	phone	הודעה קולית	голосовое сообщение
 digital	phone	לשלוח הודעה קולית	отправить голосовое сообщение
@@ -2234,6 +2403,83 @@ emergency	alarm	רסיסים	осколки (мн.)
 emergency	alarm	נפילת רסיסים	падение осколков
 emergency	alarm	פיצוץ	взрыв
 emergency	alarm	שמענו פיצוץ	мы слышали взрыв
+emotions	anger	כעס	гнев
+emotions	anger	עלבון	обида
+emotions	anger	עוינות	враждебность
+emotions	anger	רוגז	злость, досада
+emotions	anger	זעם	ярость
+emotions	anger	שנאה	ненависть
+emotions	anger	ביקורתיות	критичность, осуждение
+emotions	anger	קנאה	зависть, ревность
+emotions	anger	אנוכיות	эгоизм
+emotions	anger	תסכול	фрустрация
+emotions	anger	השתוללות	буйство, неистовство
+emotions	anger	עצבנות	раздражение
+emotions	anger	ספקנות	скепсис
+emotions	fear	פחד	страх
+emotions	fear	תחושת דחייה	отверженность
+emotions	fear	מבוכה	смущение, замешательство
+emotions	fear	חוסר אונים	беспомощность
+emotions	fear	כניעות	покорность
+emotions	fear	פגיעות	уязвимость
+emotions	fear	חרדה	тревога
+emotions	fear	תמיהה	недоумение
+emotions	fear	חוסר כוח	бессилие
+emotions	fear	חוסר ערך	никчёмность
+emotions	fear	חולשה	слабость
+emotions	fear	תחושת טיפשות	ощущение своей глупости
+emotions	fear	חרפה	позор
+emotions	joy	שמחה	радость
+emotions	joy	התרגשות	радостное волнение
+emotions	joy	דרייב	драйв
+emotions	joy	מרץ	энергия, бодрость
+emotions	joy	עליזות	весёлость
+emotions	joy	השראה	вдохновение
+emotions	joy	מודעות	осознанность
+emotions	joy	אומץ	смелость, отвага
+emotions	joy	התלהבות	энтузиазм, увлечённость
+emotions	joy	ערנות	бодрость
+emotions	joy	השתוממות	изумление
+emotions	joy	התרסה	дерзость, вызов
+emotions	joy	התפעלות	восхищение, восторг
+emotions	power	עוצמה	мощь, сила
+emotions	power	אמונה	вера
+emotions	power	חשיבות	значимость
+emotions	power	תקווה	надежда
+emotions	power	הכרה	признание
+emotions	power	כבוד עצמי	самоуважение
+emotions	power	גאווה	гордость
+emotions	power	ביטחון	уверенность
+emotions	power	שיקול דעת	рассудительность
+emotions	power	נחיצות	нужность
+emotions	power	תחושת הערכה	оценённость
+emotions	power	סיפוק	удовлетворение
+emotions	power	התרוממות רוח	душевный подъём
+emotions	calm	רוגע	покой, спокойствие
+emotions	calm	מעורבות	вовлечённость, участие
+emotions	calm	קרבה	близость
+emotions	calm	אהבה	любовь
+emotions	calm	אמון	доверие
+emotions	calm	אכפתיות	неравнодушие, забота
+emotions	calm	הרהור	задумчивость
+emotions	calm	רגיעה	расслабленность
+emotions	calm	היענות	отзывчивость
+emotions	calm	שלווה	безмятежность
+emotions	calm	רגישות	чувствительность
+emotions	calm	הכרת תודה	благодарность
+emotions	sadness	עצב	грусть
+emotions	sadness	אשמה	вина
+emotions	sadness	בושה	стыд
+emotions	sadness	דכדוך	уныние, подавленность
+emotions	sadness	בדידות	одиночество
+emotions	sadness	שעמום	скука
+emotions	sadness	ישנוניות	сонливость
+emotions	sadness	ביישנות	застенчивость
+emotions	sadness	קיפאון	оцепенение, ступор
+emotions	sadness	אומללות	несчастье
+emotions	sadness	תחושת חוסר מסוגלות	несостоятельность
+emotions	sadness	השפלה	унижение
+emotions	sadness	אפתיה	апатия
 engineer	c0	מבט תלת מימד	3Д вид
 engineer	c0	יציאה חירום	Аварийный выход
 engineer	c0	פקוח עליון	Авторский надзор
@@ -3643,6 +3889,167 @@ engineer	c9	בנוגע ל	что касается
 engineer	c9	בהשוואה ל	по сравнению с
 engineer	c9	בהתאם ל	в зависимости от
 engineer	c9	לסיכום	подводя итог
+engineer_design	office	מתכננת	проектировщица (ж)
+engineer_design	office	מהנדסת קונסטרוקציה	инженер-конструктор (ж)
+engineer_design	office	קונסטרוקטור	конструктор (м)
+engineer_design	office	שרטטת	чертёжница (ж)
+engineer_design	office	ראש צוות	руководитель группы
+engineer_design	office	משרד תכנון	проектное бюро
+engineer_design	office	משרד מהנדסים	инженерное бюро
+engineer_design	office	שותף	партнёр, совладелец (м)
+engineer_design	office	מהנדס אחראי	ответственный инженер
+engineer_design	office	מהנדס רשוי	лицензированный инженер
+engineer_design	office	מהנדס רשום	зарегистрированный инженер
+engineer_design	office	רשם המהנדסים והאדריכלים	регистратор инженеров и архитекторов
+engineer_design	office	בקר תכן	проверяющий инженер (контролёр проекта)
+engineer_design	office	בקרת תכן	проверка проекта (контроль расчёта)
+engineer_design	office	דיווח שעות	отчёт по рабочим часам (по проектам)
+engineer_design	office	עומס עבודה	загрузка (объём работы)
+engineer_design	office	מועד הגשה	срок сдачи (подачи)
+engineer_design	office	הגשה	подача, сдача (документов)
+engineer_design	office	דדליין	дедлайн, крайний срок
+engineer_design	office	חלוקת עבודה	распределение работы
+engineer_design	office	שלב תכנון	стадия проектирования
+engineer_design	office	ישיבת תכנון	проектное совещание
+engineer_design	office	עדכון תוכניות	корректировка чертежей
+engineer_design	office	מתי ההגשה?	когда сдача?
+engineer_design	office	צריך לעדכן את התוכניות	нужно обновить чертежи
+engineer_design	office	שלחתי גרסה מעודכנת	я отправил(а) обновлённую версию
+engineer_design	office	מי מטפל בפרויקט הזה?	кто ведёт этот проект?
+engineer_design	office	זה יהיה מוכן עד מחר	это будет готово к завтрашнему дню
+engineer_design	office	אני צריך עוד יום	мне нужен ещё один день (м)
+engineer_design	office	אני צריכה עוד יום	мне нужен ещё один день (ж)
+engineer_design	office	תעביר את זה לשרטט	передай это чертёжнику (м)
+engineer_design	analysis	מודל	модель (расчётная)
+engineer_design	analysis	מקרה עומס	случай нагружения (load case)
+engineer_design	analysis	מודל ממוחשב	компьютерная модель
+engineer_design	analysis	ניתוח סטטי	статический анализ
+engineer_design	analysis	ניתוח דינמי	динамический анализ
+engineer_design	analysis	ניתוח סייסמי	сейсмический расчёт
+engineer_design	analysis	ניתוח לא ליניארי	нелинейный расчёт
+engineer_design	analysis	ספקטרום תגובה	спектр отклика
+engineer_design	analysis	שיטת האלמנטים הסופיים	метод конечных элементов
+engineer_design	analysis	מקדם בטיחות	коэффициент запаса (безопасности)
+engineer_design	analysis	כוח גזירה בבסיס	сдвигающая сила в основании (base shear)
+engineer_design	analysis	תזוזה בין-קומתית	межэтажный перекос (дрейф)
+engineer_design	analysis	תזוזה אופקית	горизонтальное перемещение
+engineer_design	analysis	מאמץ	напряжение (механическое)
+engineer_design	analysis	מאמץ לחיצה	сжимающее напряжение
+engineer_design	analysis	מאמץ מתיחה	растягивающее напряжение
+engineer_design	analysis	מרכז קשיחות	центр жёсткости
+engineer_design	analysis	זמן מחזור	период колебаний
+engineer_design	analysis	תנודה	колебание
+engineer_design	analysis	ריסון	демпфирование (затухание)
+engineer_design	analysis	התהפכות	опрокидывание
+engineer_design	analysis	בדיקת חתך	проверка сечения
+engineer_design	analysis	גיליון חישוב	расчётная таблица (Excel)
+engineer_design	analysis	הנחות תכנון	расчётные допущения (предпосылки)
+engineer_design	analysis	נתוני תכנון	исходные данные для проектирования
+engineer_design	analysis	תוכנת חישוב	расчётная программа
+engineer_design	analysis	תוכנת ETABS	программа ETABS
+engineer_design	analysis	תוכנת SAP2000	программа SAP2000
+engineer_design	analysis	להריץ	запускать (расчёт, модель)
+engineer_design	analysis	המודל לא מתכנס	модель не сходится
+engineer_design	analysis	תריץ את המודל שוב	прогони модель ещё раз (м)
+engineer_design	analysis	צריך לחזק את העמוד	нужно усилить колонну
+engineer_design	analysis	צריך להגדיל את החתך	нужно увеличить сечение
+engineer_design	analysis	החתך לא עובר	сечение не проходит (по расчёту)
+engineer_design	analysis	הזיון לא מספיק	армирования недостаточно
+engineer_design	analysis	בדקתי את החישוב	я проверил(а) расчёт
+engineer_design	loads	עומס שלג	снеговая нагрузка
+engineer_design	loads	עומס אופייני	нормативная (характеристическая) нагрузка
+engineer_design	loads	עומס תכן	расчётная нагрузка
+engineer_design	loads	עומס זמני	кратковременная нагрузка (на ограниченный срок)
+engineer_design	loads	עומס מחיצות	нагрузка от перегородок
+engineer_design	loads	עומס ציוד	нагрузка от оборудования
+engineer_design	loads	עומס אדמה	нагрузка от грунта (засыпки)
+engineer_design	loads	עומס רכב כיבוי	нагрузка от пожарной машины
+engineer_design	loads	עומס טמפרטורה	температурное воздействие
+engineer_design	loads	עומס הדף	нагрузка от взрывной волны
+engineer_design	loads	עומס בזמן ביצוע	нагрузка в период строительства
+engineer_design	loads	ת"י 412	израильский стандарт 412 (нагрузки на здания: нормативные нагрузки)
+engineer_design	loads	ת"י 414	израильский стандарт 414 (ветровые нагрузки)
+engineer_design	loads	ת"י 1225	израильский стандарт 1225 (нормы стальных конструкций)
+engineer_design	loads	ת"י 1142	израильский стандарт 1142 (ограждения и поручни)
+engineer_design	loads	חוקת הבטון	нормы проектирования бетонных конструкций
+engineer_design	loads	דרישות התקן	требования стандарта
+engineer_design	loads	אזור סייסמי	сейсмическая зона
+engineer_design	loads	תאוצת קרקע	ускорение грунта (сейсмическое)
+engineer_design	loads	מקדם אתר	коэффициент площадки (грунтовых условий) в сейсмическом расчёте
+engineer_design	loads	סוג קרקע	тип (категория) грунта
+engineer_design	loads	מקדם חשיבות	коэффициент значимости здания
+engineer_design	loads	מקדם הפחתה	коэффициент редукции сейсмических сил (K; аналог R / q)
+engineer_design	loads	לחץ קרקע	давление грунта
+engineer_design	loads	לחץ קרקע אקטיבי	активное давление грунта
+engineer_design	loads	לחץ קרקע פסיבי	пассивный отпор грунта
+engineer_design	loads	לחץ הידרוסטטי	гидростатическое давление
+engineer_design	loads	כוח עילוי	выталкивающая (архимедова) сила
+engineer_design	loads	מה העומס השימושי בקומה?	какая полезная нагрузка на этаже?
+engineer_design	elements	גרעין	ядро жёсткости
+engineer_design	elements	קיר גזירה	стена жёсткости (диафрагма)
+engineer_design	elements	רפסודה	фундаментная плита
+engineer_design	elements	יסוד בודד	отдельный (столбчатый) фундамент
+engineer_design	elements	יסוד עובר	ленточный фундамент
+engineer_design	elements	כלונס קדוח	буронабивная свая
+engineer_design	elements	קורת קשר	связевая балка
+engineer_design	elements	קורת שפה	краевая (контурная) балка
+engineer_design	elements	קורה הפוכה	обратная балка (выступает над плитой)
+engineer_design	elements	תקרת צלעות	ребристое перекрытие
+engineer_design	elements	תקרה דו-כיוונית	плита, работающая в двух направлениях
+engineer_design	elements	תקרה חד-כיוונית	плита, работающая в одном направлении
+engineer_design	elements	תקרת גג	плита покрытия
+engineer_design	elements	קיר מרתף	стена подвала
+engineer_design	elements	רצפת מרתף	днище (пол) подвала
+engineer_design	elements	פתח	проём, отверстие
+engineer_design	elements	פתח בתקרה	отверстие в перекрытии
+engineer_design	elements	אלמנט נושא	несущий элемент
+engineer_design	elements	שלד	несущий каркас
+engineer_design	elements	שלד הבניין	каркас здания
+engineer_design	elements	חיזוק	усиление (конструкции)
+engineer_design	elements	עמוד עגול	круглая колонна
+engineer_design	elements	עמוד פלדה	стальная колонна
+engineer_design	elements	קורת פלדה	стальная балка
+engineer_design	elements	פלטת בסיס	опорная плита (базы колонны)
+engineer_design	elements	חיבור קשיח	жёсткий узел
+engineer_design	elements	חיבור פרקי	шарнирный узел
+engineer_design	elements	תפר יציקה	рабочий шов бетонирования
+engineer_design	elements	רשת עליונה	верхняя арматурная сетка
+engineer_design	elements	רשת תחתונה	нижняя арматурная сетка
+engineer_design	docs	דו"ח חישובים	отчёт по расчётам
+engineer_design	docs	מכון בקרה	контрольный институт (частная экспертиза проекта)
+engineer_design	docs	הערות לתוכניות	замечания к чертежам
+engineer_design	docs	מענה להערות	ответ на замечания
+engineer_design	docs	הגשה חוזרת	повторная подача
+engineer_design	docs	תיק פרויקט	папка (дело) проекта
+engineer_design	docs	תיק מידע	информационное досье участка
+engineer_design	docs	הצהרת מהנדס	декларация инженера
+engineer_design	docs	אישור מהנדס	подтверждение инженера
+engineer_design	docs	חתימת מהנדס	подпись инженера
+engineer_design	docs	מתכנן השלד	проектировщик несущего каркаса
+engineer_design	docs	אחראי לביקורת על הביצוע	ответственный за контроль исполнения
+engineer_design	docs	רישוי	выдача разрешений (лицензирование)
+engineer_design	docs	מחלקת רישוי	отдел выдачи разрешений
+engineer_design	docs	תקנות התכנון והבנייה	правила (постановления) о планировании и строительстве
+engineer_design	docs	רקע אדריכלי	архитектурная подоснова (подложка)
+engineer_design	docs	תוכניות להיתר	чертежи для получения разрешения
+engineer_design	docs	גרמושקה	комплект чертежей на разрешение («гармошка»)
+engineer_design	docs	דו"ח קרקע	геотехнический отчёт
+engineer_design	docs	סקר הנדסי	инженерное обследование
+engineer_design	docs	מפת מדידה	топографическая съёмка (геоподоснова)
+engineer_design	docs	דו"ח פיקוח עליון	отчёт авторского надзора
+engineer_design	docs	אישור פיקוד העורף	согласование Командования тыла (по убежищам)
+engineer_design	docs	אישור אכלוס	разрешение на заселение
+engineer_design	docs	שלח את החישוב לבדיקה	отправь расчёт на проверку (м)
+engineer_design	docs	שלחי את החישוב לבדיקה	отправь расчёт на проверку (ж)
+engineer_design	docs	צריך לתאם עם האדריכל	нужно согласовать с архитектором
+engineer_design	docs	האדריכל שינה את התוכנית	архитектор изменил план
+engineer_design	docs	התוכניות אושרו	чертежи утверждены
+engineer_design	docs	יש הערות מהבקרה	есть замечания от проверки
+engineer_design	docs	צריך לתקן לפי ההערות	нужно исправить по замечаниям
+engineer_design	docs	חסרה חתימה	не хватает подписи
+engineer_design	docs	מתי מגישים לוועדה?	когда подаём в комиссию?
+engineer_design	docs	הוועדה דרשה תיקונים	комиссия потребовала исправлений
+engineer_design	docs	קיבלנו רקע מעודכן מהאדריכל	мы получили обновлённую подоснову от архитектора
 engineer_phrases	site	מתי מגיע המנוף?	когда приедет кран?
 engineer_phrases	site	המשאית עם האלמנטים בדרך	грузовик с элементами в пути
 engineer_phrases	site	איפה מורידים את הלוחות?	где выгружаем плиты?
