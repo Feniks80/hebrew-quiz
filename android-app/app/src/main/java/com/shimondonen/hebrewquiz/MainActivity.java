@@ -142,6 +142,17 @@ public class MainActivity extends Activity implements TextToSpeech.OnInitListene
     }
 
     private int ttsTries = 0;
+    private volatile int lastInitStatus = 1;          // 1 = not started yet
+    private volatile String pendingText, pendingLang;
+    private volatile double pendingRate = 1.0;
+
+    /** (Re)creates the speech engine; used on start-up failures and when the app comes back. */
+    private void restartTts() {
+        ttsReady = false;
+        currentLang = null;
+        try { if (tts != null) tts.shutdown(); } catch (Exception ignored) {}
+        tts = new TextToSpeech(getApplicationContext(), this);
+    }
 
     /** Locale for the app's language codes; Hebrew falls back to the old 'iw' code. */
     private static Locale[] localesFor(String lang) {
@@ -152,13 +163,11 @@ public class MainActivity extends Activity implements TextToSpeech.OnInitListene
 
     @Override
     public void onInit(int status) {
+        lastInitStatus = status;
         if (status != TextToSpeech.SUCCESS) {
             // the engine may still be starting right after installation: try again a few times
-            if (ttsTries++ < 3 && webView != null) {
-                webView.postDelayed(() -> {
-                    try { if (tts != null) tts.shutdown(); } catch (Exception ignored) {}
-                    tts = new TextToSpeech(getApplicationContext(), MainActivity.this);
-                }, 1500);
+            if (ttsTries++ < 5 && webView != null) {
+                webView.postDelayed(this::restartTts, 1500);
             }
             return;
         }
@@ -169,7 +178,28 @@ public class MainActivity extends Activity implements TextToSpeech.OnInitListene
                 @Override public void onDone(String utteranceId) {}
                 @Override public void onError(String utteranceId) {}
             });
+            // a phrase requested while the engine was still starting is spoken now
+            String t = pendingText;
+            if (t != null) { pendingText = null; speakNow(t, pendingLang, pendingRate); }
         }
+    }
+
+    private boolean speakNow(String text, String lang, double rate) {
+        if (tts == null || text == null || text.isEmpty()) return false;
+        if (!(lang == null ? currentLang == null : lang.equals(currentLang))) {
+            int result = TextToSpeech.LANG_NOT_SUPPORTED;
+            for (Locale loc : localesFor(lang)) {
+                result = tts.setLanguage(loc);
+                if (result >= 0) break;
+            }
+            if (result < 0) { currentLang = null; return false; }
+            currentLang = lang;
+        }
+        float r = (float) rate;
+        if (r < 0.1f) r = 0.1f;
+        if (r > 2f) r = 2f;
+        tts.setSpeechRate(r);
+        return tts.speak(text, TextToSpeech.QUEUE_FLUSH, null, "u" + System.currentTimeMillis()) == TextToSpeech.SUCCESS;
     }
 
     @Override
@@ -209,6 +239,12 @@ public class MainActivity extends Activity implements TextToSpeech.OnInitListene
     }
 
     @Override
+    protected void onResume() {
+        super.onResume();
+        if (!ttsReady && lastInitStatus != 1) { ttsTries = 0; restartTts(); }
+    }
+
+    @Override
     public void onBackPressed() {
         if (webView != null && webView.canGoBack()) {
             webView.goBack();
@@ -233,28 +269,32 @@ public class MainActivity extends Activity implements TextToSpeech.OnInitListene
     public class TtsBridge {
         @JavascriptInterface
         public boolean speak(String text, String lang, double rate) {
-            if (!ttsReady || tts == null || text == null || text.isEmpty()) return false;
-
-            if (!(lang == null ? currentLang == null : lang.equals(currentLang))) {
-                int result = TextToSpeech.LANG_NOT_SUPPORTED;
-                for (Locale loc : localesFor(lang)) {
-                    result = tts.setLanguage(loc);
-                    if (result >= 0) break;
-                }
-                if (result < 0) {
-                    currentLang = null;
-                    return false;
-                }
-                currentLang = lang;
+            if (text == null || text.isEmpty()) return false;
+            if (!ttsReady || tts == null) {
+                // engine not ready yet (just installed / woke up): remember the phrase and (re)start it
+                pendingText = text; pendingLang = lang; pendingRate = rate;
+                if (tts == null || lastInitStatus == TextToSpeech.ERROR) runOnUiThread(() -> { ttsTries = 0; restartTts(); });
+                return true;
             }
+            return speakNow(text, lang, rate);
+        }
 
-            float r = (float) rate;
-            if (r < 0.1f) r = 0.1f;
-            if (r > 2f) r = 2f;
-            tts.setSpeechRate(r);
-
-            int res = tts.speak(text, TextToSpeech.QUEUE_FLUSH, null, "u" + System.currentTimeMillis());
-            return res == TextToSpeech.SUCCESS;
+        /** Diagnostics for the settings screen: engine, readiness and available voices. */
+        @JavascriptInterface
+        public String ttsInfo() {
+            try {
+                org.json.JSONObject o = new org.json.JSONObject();
+                o.put("ready", ttsReady);
+                o.put("init", lastInitStatus);
+                o.put("tries", ttsTries);
+                o.put("engine", tts != null ? String.valueOf(tts.getDefaultEngine()) : "");
+                for (String l : new String[]{"he", "ru", "en"}) {
+                    boolean ok = false;
+                    if (ttsReady && tts != null) for (Locale loc : localesFor(l)) if (tts.isLanguageAvailable(loc) >= TextToSpeech.LANG_AVAILABLE) { ok = true; break; }
+                    o.put(l, ok);
+                }
+                return o.toString();
+            } catch (Exception e) { return "{}"; }
         }
 
         @JavascriptInterface

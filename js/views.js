@@ -333,6 +333,17 @@
       if (h === 'wait') setTimeout(upd, 400);
     }
     upd(); setTimeout(upd, 1600);
+    /* Android only: what the speech engine reports, so a missing voice can be diagnosed */
+    if (window.AndroidTTS && typeof window.AndroidTTS.ttsInfo === 'function') {
+      var dg = el('div.muted', { style: 'font-size:.75em' }); v.appendChild(dg);
+      var showDiag = function () {
+        try {
+          var i = JSON.parse(window.AndroidTTS.ttsInfo() || '{}'), yn = function (b) { return b ? '✓' : '✗'; };
+          dg.textContent = HQ.t('Синтезатор') + ': ' + (i.engine || '—') + ' · ' + HQ.t('готов') + ' ' + yn(i.ready) + ' · he ' + yn(i.he) + ' · ru ' + yn(i.ru) + ' · en ' + yn(i.en) + (i.ready ? '' : ' · init ' + i.init + '/' + i.tries);
+        } catch (e) { }
+      };
+      showDiag(); setTimeout(showDiag, 1500); setTimeout(showDiag, 4000);
+    }
     v.appendChild(el('button.btn.soft', { onclick: function () { var l = HQ.lang().learn; HQ.tts.speak({ he: 'שָׁלוֹם, מַה שְּׁלוֹמְךָ?', ru: 'Здравствуйте, как дела?', en: 'Hello, how are you?' }[l], l); } }, HQ.t('Проверить звук')));
     if (window.AndroidTTS && typeof window.AndroidTTS.openTtsSettings === 'function')
       v.appendChild(el('button.btn', { onclick: function () { HQ.tts.openSettings(); } }, HQ.t('Открыть настройки голоса')));
